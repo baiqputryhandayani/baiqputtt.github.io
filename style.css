@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* ================= GLOBAL ================= */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f6fa;
+    padding: 20px;
+}
+
+h2 {
+    color: #2f3640;
+    font-weight: 600;
+}
+
+/* Container stabil */
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    overflow-x: auto;
+}
+
+/* ================= TABEL UNIVERSAL ================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th {
+    background: #1e3a8a;
+    color: white;
+    padding: 12px;
+    border: 1px solid #dcdde1;
+    text-align: center;
+    white-space: nowrap;
+}
+
+table td {
+    padding: 10px;
+    border: 1px solid #e5e7eb;
+    text-align: center;
+    white-space: nowrap;
+}
+
+table tr:nth-child(even) {
+    background: #f9fafb;
+}
+
+table tr:hover {
+    background: #eef2ff;
+}
+
+/* ================= TOMBOL UMUM ================= */
+.btn {
+    padding: 8px 15px;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+}
+
+.add { background: #44bd32; }
+.edit { background: #e1b12c; }
+.delete { background: #e84118; }
+.detail { background: #273c75; }
+
+.dashboard { background: #192a56; }
+.penilaian { background: #00a8ff; }
+.csv { background: #8c7ae6; }
+.logout { background: #c23616; }
+
+/* ================= KOLOM AKSI (SEMUA TABEL) ================= */
+.aksi {
+    white-space: nowrap;
+    text-align: center;
+}
+
+.aksi .btn {
+    width: 70px;
+    text-align: center;
+    padding: 8px 0;
+    font-size: 13px;
+    border-radius: 6px;
+    margin: 2px 3px;
+}
+
+/* ================= FORM ================= */
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #dcdde1;
+    border-radius: 5px;
+    margin-bottom: 12px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* ================= LOGIN PAGE ================= */
+body.login-page {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background: url('assets/img/bg-login.jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    width: 420px;
+    padding: 45px 40px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.10);
+    backdrop-filter: blur(18px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+    text-align: center;
+}
+
+.login-box h2 {
+    color: #0a2a66;
+    font-weight: 800;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.login-box .sub-title {
+    color: #0a2a66;
+    font-weight: 800;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.login-box .project {
+    color: #0a2a66;
+    font-weight: 900;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 18px 0;
+    border: none;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.25);
+    color: #0a2a66;
+    font-size: 14px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-box button:hover {
+    transform: scale(1.03);
+}
